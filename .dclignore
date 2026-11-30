@@ -1,0 +1,28 @@
+.*
+bin/*.map
+package-lock.json
+yarn-lock.json
+build.json
+export
+tsconfig.json
+tslint.json
+node_modules
+*.ts
+*.tsx
+.vscode
+Dockerfile
+dist
+README.md
+*.blend
+*.fbx
+*.zip
+*.rar
+*.md
+src
+# Local source textures are already embedded in the arena GLB.
+textures_cache/
+# Recovered audio is copied into assets/sounds when used.
+lostnfound/
+# Editor and agent files, never part of the deployed scene
+cursor.config
+cursorignore
